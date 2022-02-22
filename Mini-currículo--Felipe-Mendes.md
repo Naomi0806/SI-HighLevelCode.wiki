@@ -1,0 +1,1 @@
+Meu nome é Felipe Mendes, atualmente curso Sistemas de informação na Universidade Mackenzie, tenho 20 anos, e trabalho por enquanto na área de administração.
