@@ -1,2 +1,3 @@
 Diagrama De Sequencia:
-![diagrama de sequencia](https://user-images.githubusercontent.com/104692185/167339205-1ebcfb48-7a04-47c5-b4ec-e259b8156909.png)
+![diagrama de sequencia (1)](https://user-images.githubusercontent.com/104692185/167403624-7348630d-1d3d-4eea-b030-14621c675be0.png)
+
