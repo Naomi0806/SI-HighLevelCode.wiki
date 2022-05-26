@@ -1,1 +1,3 @@
-[Contribuicao_Individual_do_Joao_Pedro.pdf](https://github.com/Naomi0806/SI-HighLevelCode/files/8406016/Contribuicao_Individual_do_Joao_Pedro.pdf)
+Segue o Caso de Uso:
+[Caso_de_Uso_JoaoPedroFurquimLeal.pdf](https://github.com/Naomi0806/SI-HighLevelCode/files/8776045/Caso_de_Uso_JoaoPedroFurquimLeal.pdf)
+
